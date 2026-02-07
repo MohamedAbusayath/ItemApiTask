@@ -25,7 +25,7 @@ public class Item {
 		this.name = name;
 		this.description = description;
 	}
-
+	
 
 	public Long getId() {
 		return id;
